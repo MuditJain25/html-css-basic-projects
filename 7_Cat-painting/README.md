@@ -1,0 +1,2 @@
+Mastering CSS positioning is essential for creating visually appealing and responsive web layouts.
+In this project, a cat clip-art is created using CSS absolute positioning, z-index property,transfrom property.
